@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+env/
+.venv/
+
+# Outputs
+outputs/
+
+# Images (don't commit large image files)
+*.jpeg
+*.jpg
+*.png
+*.bmp
+*.tiff
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
